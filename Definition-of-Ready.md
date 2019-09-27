@@ -13,4 +13,4 @@ For that, we recommend the following Checkpoints before adding an Issue:
 * The Issue is labeled
    „bug“ for a needed Bugfix\
    „documentation“ for an expansion of our documentary\
-   „enhancement“ for a new Feature or an Improvement of existing Features
+   „enhancement“ for a new Feature or an Improvement of existing Features\
