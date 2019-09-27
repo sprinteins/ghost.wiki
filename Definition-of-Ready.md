@@ -9,8 +9,8 @@ For that, we recommend the following Checkpoints before adding an Issue:
     what has to be done, to finish that Issue successfully?\
     in case of a Bugfix: what are the steps to reproduce the bug, what are the expected and 
         actual behaviors?\
-    eventually additional infos that are helpful\
+    eventually additional infos that are helpful
 * The Issue is labeled
    „bug“ for a needed Bugfix\
    „documentation“ for an expansion of our documentary\
-   „enhancement“ for a new Feature or an Improvement of existing Features\
+   „enhancement“ for a new Feature or an Improvement of existing Features
